@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>KnowAI - Protótipo</title>
+<style>
+*{box-sizing:border-box;font-family:Arial, sans-serif}
+body{margin:0;background:#f4f7fb;color:#1f2937}
+.container{display:flex;min-height:100vh}
+.sidebar{width:240px;background:#111827;color:white;padding:30px 20px}
+.sidebar h1{color:#60a5fa}
+.sidebar a{display:block;color:white;text-decoration:none;margin:18px 0;padding:12px;border-radius:8px}
+.sidebar a:hover{background:#2563eb}
+.main{flex:1;padding:40px}
+.card{background:white;padding:25px;border-radius:16px;box-shadow:0 5px 20px #0001;margin-bottom:25px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+button{background:#2563eb;color:white;border:0;padding:14px 22px;border-radius:10px;cursor:pointer}
+input,textarea{width:100%;padding:14px;margin:10px 0;border:1px solid #ddd;border-radius:10px}
+.screen{display:none}
+.screen:target{display:block}
+#login{display:block}
+.title{font-size:34px;margin-bottom:5px}
+.badge{background:#dbeafe;color:#1d4ed8;padding:6px 12px;border-radius:20px;display:inline-block}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="sidebar">
+    <h1>KnowAI</h1>
+    <a href="#login">Login</a>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#upload">Upload</a>
+    <a href="#resultado">Resultado IA</a>
+    <a href="#chat">Chat IA</a>
+    <a href="#base">Base</a>
+    <a href="#perfil">Perfil</a>
+  </div>
+
+  <div class="main">
+
+    <section id="login" class="screen">
+      <div class="card">
+        <h2 class="title">KnowAI</h2>
+        <p>Aprenda, organize e encontre informações utilizando Inteligência Artificial.</p>
+        <input placeholder="E-mail">
+        <input placeholder="Senha" type="password">
+        <a href="#dashboard"><button>Entrar</button></a>
+      </div>
+    </section>
+
+    <section id="dashboard" class="screen">
+      <h2 class="title">Olá, Marcus!</h2>
+      <input placeholder="Pesquisar documentos, procedimentos ou dúvidas...">
+      <div class="grid">
+        <div class="card"><h3>Documentos</h3><p>248 processados</p></div>
+        <div class="card"><h3>Consultas IA</h3><p>1.432 consultas</p></div>
+        <div class="card"><h3>Tempo economizado</h3><p>87 horas</p></div>
+        <div class="card"><h3>Categorias</h3><p>56 áreas</p></div>
+      </div>
+      <div class="card">
+        <h3>Resumo</h3>
+        <p>A KnowAI centraliza documentos e permite consultas rápidas com IA.</p>
+      </div>
+    </section>
+
+    <section id="upload" class="screen">
+      <div class="card">
+        <h2 class="title">Enviar Documento</h2>
+        <p class="badge">PDF, DOCX ou TXT</p>
+        <input type="file">
+        <button>Processar com IA</button>
+        <p>A IA irá ler, resumir, categorizar e permitir perguntas sobre o conteúdo.</p>
+      </div>
+    </section>
+
+    <section id="resultado" class="screen">
+      <div class="card">
+        <h2 class="title">Resultado da Análise</h2>
+        <h3>Manual de Integração.pdf</h3>
+        <p>A plataforma utiliza APIs REST para comunicação entre serviços e autenticação segura.</p>
+        <p><b>Palavras-chave:</b> API, Segurança, Integração, Banco de Dados</p>
+        <button>Fazer perguntas</button>
+        <button>Salvar conhecimento</button>
+      </div>
+    </section>
+
+    <section id="chat" class="screen">
+      <div class="card">
+        <h2 class="title">Assistente KnowAI</h2>
+        <p><b>Usuário:</b> Qual é o processo de integração?</p>
+        <p><b>IA:</b> A integração ocorre por APIs REST autenticadas com tokens de segurança.</p>
+        <textarea placeholder="Digite sua pergunta..."></textarea>
+        <button>Enviar</button>
+      </div>
+    </section>
+
+    <section id="base" class="screen">
+      <h2 class="title">Base de Conhecimento</h2>
+      <div class="grid">
+        <div class="card">Recursos Humanos</div>
+        <div class="card">Tecnologia</div>
+        <div class="card">Processos</div>
+        <div class="card">Treinamentos</div>
+        <div class="card">Compliance</div>
+        <div class="card">Financeiro</div>
+      </div>
+    </section>
+
+    <section id="perfil" class="screen">
+      <div class="card">
+        <h2 class="title">Perfil do Usuário</h2>
+        <p><b>Nome:</b> Marcus Calazans</p>
+        <p><b>Plano:</b> Premium</p>
+        <p><b>Documentos enviados:</b> 248</p>
+        <p><b>Consultas realizadas:</b> 1.432</p>
+        <button>Configurações</button>
+        <button>Sair</button>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+</body>
+</html>
